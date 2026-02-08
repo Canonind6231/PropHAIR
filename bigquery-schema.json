@@ -1,0 +1,68 @@
+[
+  {
+    "name": "anonymous_user_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Anonymized ID stored in local storage"
+  },
+  {
+    "name": "session_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Session specific ID"
+  },
+  {
+    "name": "event_name",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Name of the action (e.g., mode_selected, style_generated)"
+  },
+  {
+    "name": "timestamp",
+    "type": "TIMESTAMP",
+    "mode": "REQUIRED",
+    "description": "Time of event"
+  },
+  {
+    "name": "url",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Current page URL"
+  },
+  {
+    "name": "user_agent",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Browser user agent"
+  },
+  {
+    "name": "gender",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Detected gender from AI analysis"
+  },
+  {
+    "name": "face_shape",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Detected face shape"
+  },
+  {
+    "name": "mode",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "App mode (recommend or match)"
+  },
+  {
+    "name": "anonymized_location",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "City/District level location"
+  },
+  {
+    "name": "event_data",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "JSON string containing extra event details"
+  }
+]

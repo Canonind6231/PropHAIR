@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PropHAIR - Professional AI Hair Stylist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400..700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Lora', 'serif'],
+            },
+            colors: {
+                primary: {
+                    DEFAULT: '#2563EB', // Blue base
+                    purple: '#9333EA',  // Purple accent
+                    pink: '#EC4899',    // Pink accent
+                }
+            }
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@react-google-maps/api": "https://esm.sh/@react-google-maps/api@^2.19.3",
+    "@google-cloud/functions-framework": "https://esm.sh/@google-cloud/functions-framework@^5.0.0",
+    "@google-cloud/storage": "https://esm.sh/@google-cloud/storage@^7.18.0",
+    "google-auth-library": "https://esm.sh/google-auth-library@^10.5.0",
+    "googleapis": "https://esm.sh/googleapis@^170.1.0",
+    "@google-cloud/bigquery": "https://esm.sh/@google-cloud/bigquery@^8.1.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-white text-gray-800">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

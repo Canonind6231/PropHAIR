@@ -1,0 +1,8 @@
+{
+  "name": "PropHAIR",
+  "description": "PropHAIR - Professional AI Hair Stylist. Discover your proper look with advanced AI analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
